@@ -1,41 +1,55 @@
 <!DOCTYPE html>
 <html lang="uk">
 <head>
-    <title>Графічний дизайн | ЗНУ</title>
-    <link rel="shortcut icon" href="./image/favicon.svg" type="image/svg+xml">
-    <link rel="stylesheet" href="./css/style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Контакти | Графічний дизайн — ЗНУ</title>
+    <link rel="stylesheet" href="./css/main.css">
 </head>
-
 <body>
-    <header class="header">
-        <div class="wrapper">
-       
-          <div class="header_wrapper">
-           
-              <div class="wrapper_logo"> 
-                 <a href="/" class="wrapper_logo-link">
-                     <img src="./image/logo.png" alt="logo" class="wrapper_logo-pic">
-                 </a>
-              </div>
-
-              <nav class="header_nav">
-                  <ul class="header_list-menu">
-                      <li class="header_item">
-                          <a href="#" class="header_link">Головна</a>
-                      </li>
-                      <li class="header_item">
-                          <a href="#" class="header_link">Новини</a>
-                      </li>
-                      <li class="header_item">
-                          <a href="#" class="header_link">Навчання</a>
-                      </li>
-                      <li class="header_item">
-                          <a href="#" class="header_link">Контакти</a>
-                      </li>
-                  </ul>
-              </nav>
-          </div>
+    <header>
+        <img src="./image/logo.png" alt="Логотип ЗНУ">
+        <div class="header-title">
+            <h2>Графічний дизайн | ЗНУ</h2>
+            <p>Факультет соціальної педагогіки та психології</p>
         </div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Головна</a></li>
+                <li><a href="news.html">Новини</a></li>
+                <li><a href="education.html">Навчання</a></li>
+                <li><a href="contacts.html">Контакти</a></li>
+            </ul>
+        </nav>
     </header>
-</body>
 
+    <main>
+        <h1>Зворотний зв'язок</h1>
+        <p>Маєте запитання щодо вступу чи навчання на кафедрі дизайну? Заповніть форму нижче.</p>
+
+        <form class="contact-form" action="#" method="post">
+            <div class="form-group">
+                <label for="name">Ім’я</label>
+                <input type="text" id="name" name="name" placeholder="Ваше ім'я" required>
+            </div>
+
+            <div class="form-group">
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" placeholder="Ваш email" required>
+            </div>
+
+            <div class="form-group">
+                <label for="message">Повідомлення</label>
+                <textarea id="message" name="message" rows="5" placeholder="Ваше повідомлення" required></textarea>
+            </div>
+
+            <button type="submit" class="btn-submit">Надіслати</button>
+        </form>
+    </main>
+
+    <footer>
+        <p>© 2026 Запорізький національний університет</p>
+        <p>Освітня програма «Графічний дизайн»</p>
+    </footer>
+</body>
+</html>
