@@ -183,8 +183,17 @@ footer p {
     font-weight: bold;
 }
 
-.schedule-table tr:nth-child(even) {
+.day-cell {
     background-color: #f9f8f6;
+    font-weight: bold;
+    color: #263b50;
+    vertical-align: middle;
+    text-align: center;
+    width: 160px;
+}
+
+.schedule-table tbody tr:hover td:not(.day-cell) {
+    background-color: #f5f3ef;
 }
 
 /* --- СТИЛІ ДЛЯ ФОРМИ ЗВОРОТНОГО ЗВ'ЯЗКУ (contacts.html) --- */
