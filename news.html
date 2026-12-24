@@ -1,41 +1,65 @@
 <!DOCTYPE html>
 <html lang="uk">
 <head>
-    <title>Графічний дизайн | ЗНУ</title>
-    <link rel="shortcut icon" href="./image/favicon.svg" type="image/svg+xml">
-    <link rel="stylesheet" href="./css/style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Новини | Графічний дизайн — ЗНУ</title>
+    <link rel="stylesheet" href="./css/main.css">
 </head>
-
 <body>
-    <header class="header">
-        <div class="wrapper">
-       
-          <div class="header_wrapper">
-           
-              <div class="wrapper_logo"> 
-                 <a href="/" class="wrapper_logo-link">
-                     <img src="./image/logo.png" alt="logo" class="wrapper_logo-pic">
-                 </a>
-              </div>
-
-              <nav class="header_nav">
-                  <ul class="header_list-menu">
-                      <li class="header_item">
-                          <a href="#" class="header_link">Головна</a>
-                      </li>
-                      <li class="header_item">
-                          <a href="#" class="header_link">Новини</a>
-                      </li>
-                      <li class="header_item">
-                          <a href="#" class="header_link">Навчання</a>
-                      </li>
-                      <li class="header_item">
-                          <a href="#" class="header_link">Контакти</a>
-                      </li>
-                  </ul>
-              </nav>
-          </div>
+    <header>
+        <img src="./image/logo.png" alt="Логотип ЗНУ">
+        <div class="header-title">
+            <h2>Графічний дизайн | ЗНУ</h2>
+            <p>Факультет соціальної педагогіки та психології</p>
         </div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Головна</a></li>
+                <li><a href="news.html">Новини</a></li>
+                <li><a href="education.html">Навчання</a></li>
+                <li><a href="contacts.html">Контакти</a></li>
+            </ul>
+        </nav>
     </header>
-</body>
 
+    <main>
+        <h1>Останні новини кафедри</h1>
+        <p>Актуальні події, виставки та творчі проєкти студентів освітньої програми «Графічний дизайн».</p>
+
+        <div class="news-grid">
+            <article class="news-card">
+                <img src="./image/news1.jpg" alt="Виставка плакатів">
+                <div class="news-content">
+                    <span class="news-date">18 грудня 2026</span>
+                    <h3>Виставка екологічних плакатів студентів</h3>
+                    <p>Студенти кафедри дизайну представили серію соціальних плакатів, присвячених свідомому споживанню та захисту довкілля.</p>
+                </div>
+            </article>
+
+            <article class="news-card">
+                <img src="./image/news2.jpg" alt="Воркшоп з типографіки">
+                <div class="news-content">
+                    <span class="news-date">10 грудня 2026</span>
+                    <h3>Відкритий воркшоп із сучасної типографіки</h3>
+                    <p>Відбувся практичний майстер-клас зі створення шрифтових композицій та роботи з модульними сітками у вебдизайні.</p>
+                </div>
+            </article>
+
+            <article class="news-card">
+                <img src="./image/news3.jpg" alt="Захист курсових проєктів">
+                <div class="news-content">
+                    <span class="news-date">22 грудня 2026</span>
+                    <h3>Захист курсових проєктів із проєктування</h3>
+                    <p>Майбутні графічні дизайнери презентували авторські концепції візуальної комунікації та серії рекламних постерів.</p>
+                </div>
+            </article>
+        </div>
+    </main>
+
+    <footer>
+        <p>© 2026 Запорізький національний університет</p>
+        <p>Освітня програма «Графічний дизайн»</p>
+    </footer>
+</body>
+</html>
