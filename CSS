@@ -5,25 +5,31 @@
 }
 
 body {
-    font-family: Arial, sans-serif;
-    background-color: #f5f3ef;
-    color: #292929;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background-color: #f7f5fc;
+    color: #241b35;
     line-height: 1.6;
 }
 
+/* --- ШАПКА САЙТУ З ФІРМОВИМ ГРАДІЄНТОМ КАФЕДРИ ДИЗАЙНУ --- */
 header {
-    background-color: #263b50;
+    background: linear-gradient(135deg, #4325c4 0%, #8c30f5 55%, #c039d7 100%);
     color: white;
     padding: 20px 5%;
     display: flex;
     align-items: center;
     gap: 20px;
     flex-wrap: wrap;
+    box-shadow: 0 4px 15px rgba(91, 33, 182, 0.25);
 }
 
-header img {
+.logo-box {
     width: 64px;
     height: 64px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
 }
 
 .header-title {
@@ -32,13 +38,14 @@ header img {
 
 .header-title h2 {
     font-size: 24px;
-    color: white;
+    color: #ffffff;
     margin-bottom: 4px;
+    letter-spacing: 0.5px;
 }
 
 .header-title p {
     font-size: 13px;
-    color: #d5dce3;
+    color: #ebe2ff;
     margin-bottom: 0;
 }
 
@@ -50,16 +57,21 @@ nav ul {
 }
 
 nav a {
-    color: white;
+    color: #ffffff;
     text-decoration: none;
     font-size: 16px;
-    transition: color 0.3s ease;
+    font-weight: 500;
+    padding: 6px 12px;
+    border-radius: 20px;
+    transition: all 0.3s ease;
 }
 
 nav a:hover {
-    color: #e6b96b;
+    background-color: rgba(255, 255, 255, 0.2);
+    color: #ffffff;
 }
 
+/* --- ОСНОВНИЙ КОНТЕНТ --- */
 main {
     max-width: 1000px;
     margin: 40px auto;
@@ -71,7 +83,7 @@ section {
 }
 
 h1, h2, h3 {
-    color: #263b50;
+    color: #4325c4;
     margin-bottom: 15px;
 }
 
@@ -91,22 +103,24 @@ figure {
 figure img {
     max-width: 100%;
     height: auto;
+    border-radius: 10px;
 }
 
 figcaption {
     font-size: 14px;
-    color: #777;
+    color: #6b5e82;
     margin-top: 8px;
 }
 
 hr {
     border: none;
-    border-top: 1px solid #ccc;
+    border-top: 1px solid #e2daf5;
     margin: 30px 0;
 }
 
+/* --- ПІДВАЛ САЙТУ --- */
 footer {
-    background-color: #263b50;
+    background: linear-gradient(135deg, #351c9c 0%, #7a26d9 100%);
     color: white;
     text-align: center;
     padding: 25px;
@@ -115,9 +129,10 @@ footer {
 
 footer p {
     margin: 5px;
+    color: #f3ecff;
 }
 
-/* --- СТИЛІ ДЛЯ КАРТОК НОВИН (news.html) --- */
+/* --- КАРТКИ НОВИН (news.html) --- */
 .news-grid {
     display: flex;
     gap: 20px;
@@ -127,20 +142,26 @@ footer p {
 
 .news-card {
     background-color: #ffffff;
-    border: 1px solid #dcd8d0;
-    border-radius: 8px;
+    border: 1px solid #e4dcf7;
+    border-radius: 12px;
     overflow: hidden;
     flex: 1 1 300px;
     display: flex;
     flex-direction: column;
-    box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+    box-shadow: 0 4px 12px rgba(91, 33, 182, 0.08);
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.news-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px rgba(140, 48, 245, 0.16);
 }
 
 .news-card img {
     width: 100%;
     height: 180px;
     object-fit: cover;
-    background-color: #d5dce3;
+    background-color: #ebe2ff;
 }
 
 .news-content {
@@ -152,58 +173,63 @@ footer p {
 
 .news-date {
     font-size: 12px;
-    color: #777;
+    font-weight: 600;
+    color: #8c30f5;
     margin-bottom: 8px;
+    text-transform: uppercase;
 }
 
 .news-card h3 {
     font-size: 18px;
+    color: #2d1b69;
     margin-bottom: 10px;
 }
 
-/* --- СТИЛІ ДЛЯ ТАБЛИЦІ РОЗКЛАДУ (education.html) --- */
+/* --- ТАБЛИЦЯ РОЗКЛАДУ (education.html) --- */
 .schedule-table {
     width: 100%;
     border-collapse: collapse;
     background-color: #ffffff;
     margin-top: 20px;
-    box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(91, 33, 182, 0.08);
 }
 
 .schedule-table th, 
 .schedule-table td {
-    border: 1px solid #ccc;
+    border: 1px solid #e4dcf7;
     padding: 12px 15px;
     text-align: left;
 }
 
 .schedule-table th {
-    background-color: #263b50;
+    background: linear-gradient(90deg, #4325c4 0%, #8c30f5 100%);
     color: #ffffff;
     font-weight: bold;
 }
 
 .day-cell {
-    background-color: #f9f8f6;
+    background-color: #f3edff;
     font-weight: bold;
-    color: #263b50;
+    color: #4325c4;
     vertical-align: middle;
     text-align: center;
     width: 160px;
 }
 
 .schedule-table tbody tr:hover td:not(.day-cell) {
-    background-color: #f5f3ef;
+    background-color: #faf7ff;
 }
 
-/* --- СТИЛІ ДЛЯ ФОРМИ ЗВОРОТНОГО ЗВ'ЯЗКУ (contacts.html) --- */
+/* --- ФОРМА ЗВОРОТНОГО ЗВ'ЯЗКУ (contacts.html) --- */
 .contact-form {
     background-color: #ffffff;
-    padding: 25px;
-    border-radius: 8px;
-    border: 1px solid #dcd8d0;
+    padding: 28px;
+    border-radius: 12px;
+    border: 1px solid #e4dcf7;
     max-width: 600px;
-    box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+    box-shadow: 0 4px 12px rgba(91, 33, 182, 0.08);
 }
 
 .form-group {
@@ -213,40 +239,43 @@ footer p {
 .form-group label {
     display: block;
     font-weight: bold;
-    color: #263b50;
+    color: #4325c4;
     margin-bottom: 6px;
 }
 
 .form-group input,
 .form-group textarea {
     width: 100%;
-    padding: 10px 12px;
-    border: 1px solid #ccc;
-    border-radius: 6px;
+    padding: 11px 14px;
+    border: 1px solid #d5c7f7;
+    border-radius: 8px;
     font-family: inherit;
     font-size: 15px;
+    background-color: #fcfaff;
 }
 
 .form-group input:focus,
 .form-group textarea:focus {
     outline: none;
-    border-color: #263b50;
+    border-color: #8c30f5;
+    box-shadow: 0 0 0 3px rgba(140, 48, 245, 0.15);
 }
 
 .btn-submit {
-    background-color: #263b50;
+    background: linear-gradient(135deg, #4325c4 0%, #8c30f5 100%);
     color: #ffffff;
     border: none;
-    padding: 12px 24px;
+    padding: 12px 28px;
     font-size: 16px;
-    border-radius: 20px;
+    font-weight: 600;
+    border-radius: 25px;
     cursor: pointer;
-    transition: background-color 0.3s ease;
+    transition: opacity 0.3s ease, transform 0.2s ease;
 }
 
 .btn-submit:hover {
-    background-color: #e6b96b;
-    color: #263b50;
+    opacity: 0.9;
+    transform: translateY(-1px);
 }
 
 footer p {
