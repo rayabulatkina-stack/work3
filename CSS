@@ -11,7 +11,7 @@ body {
     line-height: 1.6;
 }
 
-/* --- ШАПКА САЙТУ З ФІРМОВИМ ГРАДІЄНТОМ КАФЕДРИ ДИЗАЙНУ --- */
+/* --- ШАПКА САЙТУ --- */
 header {
     background: linear-gradient(135deg, #4325c4 0%, #8c30f5 55%, #c039d7 100%);
     color: white;
@@ -132,7 +132,7 @@ footer p {
     color: #f3ecff;
 }
 
-/* --- КАРТКИ НОВИН (news.html) --- */
+/* --- КАРТКИ НОВИН --- */
 .news-grid {
     display: flex;
     gap: 20px;
@@ -185,7 +185,7 @@ footer p {
     margin-bottom: 10px;
 }
 
-/* --- ТАБЛИЦЯ РОЗКЛАДУ (education.html) --- */
+/* --- ТАБЛИЦЯ РОЗКЛАДУ --- */
 .schedule-table {
     width: 100%;
     border-collapse: collapse;
@@ -222,7 +222,7 @@ footer p {
     background-color: #faf7ff;
 }
 
-/* --- ФОРМА ЗВОРОТНОГО ЗВ'ЯЗКУ (contacts.html) --- */
+/* --- ФОРМА ЗВОРОТНОГО ЗВ'ЯЗКУ --- */
 .contact-form {
     background-color: #ffffff;
     padding: 28px;
