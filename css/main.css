@@ -32,6 +32,21 @@ header {
     flex-shrink: 0;
 }
 
+.logo-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 50px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+}
+
+.main-logo {
+    max-width: 180px;
+    border-radius: 16px;
+    box-shadow: 0 4px 12px rgba(91, 33, 182, 0.15);
+}
+
+
 .header-title {
     flex: 1;
 }
